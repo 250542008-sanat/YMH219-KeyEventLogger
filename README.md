@@ -4,7 +4,7 @@
 ## Kurulum ve Çalıştırma Adımları
 
 1. Bu depoyu yerel bilgisayarınıza klonlayın:
-   `git clone https://github.com/250542008-sanat/NTP-KeyEventLogger.git`
+   `git clone https://github.com/250542008-sanat/YMH219-KeyEventLogger.git`
 2. Proje klasörüne girin ve `NTP-KeyEventLogger.sln` dosyasını Visual Studio ile açın.
 3. Üst menüden "Başlat" (Start) butonuna basarak veya `F5` tuşu ile uygulamayı derleyip çalıştırın.
 
