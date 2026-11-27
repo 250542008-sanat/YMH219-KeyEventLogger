@@ -1,4 +1,4 @@
-# NTP-KeyEventLogger
+# YMH219-KeyEventLogger
 ## Kullanılan Teknolojiler
 - C# / .NET Windows Forms
 ## Kurulum ve Çalıştırma Adımları
@@ -14,6 +14,12 @@
 * **Zaman Damgası:** Yakalanan her tuşu, basıldığı saat ve dakika bilgisiyle birlikte ListBox üzerinde gösterme.
 * **Oturum Yönetimi:** Kayıt işlemini başlatma, durdurma ve ekrandaki listeyi temizleme butonları.
 * **Dosyaya Kaydetme (StreamWriter):** Elde edilen tuş verilerini programın çalıştığı dizine `TusKayitlari.txt` adında bir metin belgesi olarak kalıcı şekilde kaydetme.
+
+## Bilinen Sınırlamalar / Geliştirme Notları
+
+- Uygulama yalnızca kendi penceresi odaklandığında (aktifken) tuş olaylarını yakalar; arka planda sistem geneli dinleme yapmaz.
+- Kayıtlar uygulamanın çalıştığı dizindeki `.txt` dosyasına kaydedilir.
+
 ## Ekran Görüntüleri
 
 <img width="1470" height="956" alt="Ekran Resmi 2026-11-16 15 13 26" src="https://github.com/user-attachments/assets/0005dd7c-dcff-4450-986e-105392894769" />
