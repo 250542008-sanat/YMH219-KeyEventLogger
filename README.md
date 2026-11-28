@@ -1,4 +1,6 @@
 # YMH219-KeyEventLogger
+Kısa Açıklama: C# Windows Forms kullanılarak geliştirilmiş; yalnızca kendi penceresi aktifken basılan tuşları zaman damgasıyla listeleyen ve kayıtları `.txt` dosyasına aktarabilen eğitsel tuş olay kaydedicisi.
+
 ## Kullanılan Teknolojiler
 - C# / .NET Windows Forms
 ## Kurulum ve Çalıştırma Adımları
